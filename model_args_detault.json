@@ -1,0 +1,28 @@
+{
+    "normalization": "quantile",
+    "model": {
+        "activation": "reglu",
+        "initialization": "kaiming",
+        "prenormalization": false,
+        "kv_compression": null,
+        "kv_compression_sharing": null,
+        "token_bias": true,
+        "d_ffn_factor": 1.0,
+        "ffn_dropout": 0.0,
+        "attention_dropout": 0.3,
+        "residual_dropout": 0.0,
+        "n_layers": 3,
+        "n_heads": 32,
+        "d_token": 256,
+        "init_scale": 0.01
+    },
+    "training": {
+        "max_epoch": 500,
+        "optimizer": "adamw",
+        "lr": 0.0001,
+        "weight_decay": 0.0,
+        "batch_size": 256,
+        "eval_batch_size": 512,
+        "patience": 32
+    }
+}
